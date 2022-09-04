@@ -1,10 +1,12 @@
 **whoami**
-Displays a user with their group and privilege information.
+> Displays a user with their group and privilege information.
 
 **hostname**
+
 Shows the computer's hostname.
 
 **ping**
+
 Sends TCP packets to test connections to an address. Use -c to edit the count.
 
 **ipconfig** 
