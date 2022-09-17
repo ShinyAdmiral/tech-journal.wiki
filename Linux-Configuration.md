@@ -15,4 +15,5 @@ Use the left arrow key to hover over "hide" and hit enter. This should show you 
 Input your address, gateway, domains, and DNS.
 
 Click Okay, and then back. 
+
 Your network is now set up for IPv4.
