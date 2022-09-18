@@ -26,18 +26,16 @@ Type exit to log out.
 Then, log into root. (Type root and whatever the root password is)
 
 Then use the command 'useradd' and then the name. Then give them a password with the 'passwd' command.
-'''
-[root@dhcp01-andrew ~]# useradd andrew
-[root@dhcp01-andrew ~]# passed andrew
-Changing password for user andrew
-New password: 
-Retype new password:
-passed: all authentication tokens updated successfully.
-'''
+
+>[root@dhcp01-andrew ~]# useradd andrew
+>[root@dhcp01-andrew ~]# passed andrew
+>Changing password for user andrew
+>New password: 
+>Retype new password:
+>passed: all authentication tokens updated successfully.
 
 Next type 'usermod -aG wheel' and then the user you just added
-'''
-[root@dhcp01-andrew ~]# usermod -aG wheel andrew
-'''
+>[root@dhcp01-andrew ~]# usermod -aG wheel andrew
+
 
 This will add the user to the admin group. From here, you should be able to exit and log into the new user account.
