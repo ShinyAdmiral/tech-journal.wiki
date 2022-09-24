@@ -12,7 +12,7 @@ Using the 'usermod' command you can change groups of a user. The following examp
 You can use the 'chgrp' command followed by a name to change the group a file or directory belongs to.
 
 ## Changing Permissions for Files or Directories
-You can use the 'chmod' command to edit files or directory permissions. Write who you are editing permissions for, then a + or - depending if you are adding permissions or removing permissions. Then you write the characters for the permissions
+You can use the 'chmod' command to edit files or directory permissions. Write who you are editing permissions for, then a '+' or '-' depending on if you are adding permissions or removing permissions. Then you write the characters for the permissions
 
 ### Who 
 > u: Owner
