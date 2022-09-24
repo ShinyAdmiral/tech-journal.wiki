@@ -16,13 +16,18 @@ You can use the 'chmod' command to edit files or directory permissions. Write wh
 
 ### Who 
 > u: Owner
+
 > g: group
+
 > o: other
+
 > a: all
 
 ### Permissions
 > r: Read
+
 > w: Write
+
 > x: Execute
 
 ### Example
