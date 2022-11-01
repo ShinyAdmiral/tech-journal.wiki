@@ -29,7 +29,7 @@ Then use the command 'useradd' and then the name. Then give them a password with
 
 >[root@dhcp01-andrew ~]# useradd andrew
 
->[root@dhcp01-andrew ~]# passed andrew
+>[root@dhcp01-andrew ~]# passwd andrew
 
 >Changing password for user andrew
 
